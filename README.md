@@ -28,6 +28,7 @@ The program uses a genetic algorithm to approximate the best shape, which is an 
 
 ### Planned 
 - Custom function to handle _population/generation/children_ over time, as a smaller population is needed early on (since the image is so unrefined) and much more important later on (when detail is higher)
+- Chunking the image with average values to reduce iterations in each shape
 
 ## Example Renders
 <p align="center" margin="50px" padding="0" >
